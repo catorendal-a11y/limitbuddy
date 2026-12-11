@@ -1,6 +1,6 @@
 pyserial==3.5
 psutil==7.2.2
-cryptography==50.0.2
+cryptography==51.0.1
 lz4==4.4.5
 textual==8.2.8
 rich==15.0.0
